@@ -1,4 +1,4 @@
-# FLAM R&D Assignment — Curve Parameter Estimation (θ, M, X)
+Curve Parameter Estimation (θ, M, X)
 
 **Name:** NIRANJAN  
 **Date:** 14 November 2025
