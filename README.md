@@ -1,7 +1,4 @@
-Curve Parameter Estimation (θ, M, X)
-
-**Name:** NIRANJAN  
-**Date:** 14 November 2025
+## Curve Parameter Estimation (θ, M, X)
 
 ---
 
